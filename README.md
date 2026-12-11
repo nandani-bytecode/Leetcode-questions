@@ -176,6 +176,7 @@
 | [0009-palindrome-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
@@ -193,6 +194,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0022-generate-parentheses) |
+| [0070-climbing-stairs](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -274,6 +276,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0509-fibonacci-number) |
 ## Tree
 |  |
