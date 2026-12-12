@@ -37,6 +37,7 @@
 | [0704-binary-search](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0875-koko-eating-bananas](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1004-max-consecutive-ones-iii) |
@@ -200,6 +201,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0410-split-array-largest-sum](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0746-min-cost-climbing-stairs) |
 ## Greedy
 |  |
 | ------- |
