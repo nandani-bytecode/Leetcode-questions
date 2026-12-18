@@ -33,6 +33,7 @@
 | [0213-house-robber-ii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0213-house-robber-ii) |
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0485-max-consecutive-ones) |
@@ -112,6 +113,7 @@
 | [0189-rotate-array](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -168,6 +170,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0875-koko-eating-bananas) |
@@ -366,6 +369,7 @@
 | [0078-subsets](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0090-subsets-ii) |
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -407,4 +411,12 @@
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0547-number-of-provinces) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
