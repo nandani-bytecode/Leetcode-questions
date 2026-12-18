@@ -48,6 +48,7 @@
 | [1552-magnetic-force-between-two-balls](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2965-find-missing-and-repeated-values](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
 | ------- |
@@ -59,6 +60,7 @@
 | [0242-valid-anagram](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0451-sort-characters-by-frequency) |
+| [2965-find-missing-and-repeated-values](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -186,6 +188,7 @@
 | [0412-fizz-buzz](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
+| [2965-find-missing-and-repeated-values](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
 | ------- |
@@ -193,6 +196,7 @@
 | [0074-search-a-2d-matrix](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0733-flood-fill) |
+| [2965-find-missing-and-repeated-values](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
 | ------- |
