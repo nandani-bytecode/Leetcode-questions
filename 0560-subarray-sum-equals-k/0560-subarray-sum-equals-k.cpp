@@ -1,17 +1,48 @@
+// class Solution {
+// public:
+//     int subarraySum(vector<int>& nums, int k) {
+//         int count = 0;
+//         int n = nums.size();
+//         for(int i=0;i<n;i++){
+//             int sum = nums[i];
+//             if(sum == k) count++;
+//             for(int j=i+1 ;j<n;j++){
+                
+//                 sum = sum + nums[j];
+//                 if(sum == k) count++;
+//             }
+//         }
+//         return count;
+//     }
+// };
+
+
+
+//We calculate the prefix sum we need to remove (target), use its stored frequency to count valid subarrays, and then store our current prefix sum for future iterations.
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
+
+        unordered_map<int, int> mp;
+
+        int sum = 0;
         int count = 0;
-        int n = nums.size();
-        for(int i=0;i<n;i++){
-            int sum = nums[i];
-            if(sum == k) count++;
-            for(int j=i+1 ;j<n;j++){
-                
-                sum = sum + nums[j];
-                if(sum == k) count++;
+
+        mp[0] = 1;
+
+        for(int i = 0; i < nums.size(); i++) {
+
+            sum = sum + nums[i];
+
+            int target = sum - k;
+
+            if(mp.find(target) != mp.end()) {
+                count = count + mp[target];
             }
+
+            mp[sum]++;
         }
+
         return count;
     }
 };
