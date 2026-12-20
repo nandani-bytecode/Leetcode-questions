@@ -37,6 +37,7 @@
 | [0303-range-sum-query-immutable](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0733-flood-fill) |
@@ -61,12 +62,14 @@
 | [0242-valid-anagram](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0451-sort-characters-by-frequency) |
+| [0560-subarray-sum-equals-k](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0410-split-array-largest-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1480-running-sum-of-1d-array) |
