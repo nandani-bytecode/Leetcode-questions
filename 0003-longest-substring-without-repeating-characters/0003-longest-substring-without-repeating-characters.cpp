@@ -50,6 +50,7 @@
 
 
 //striver
+//used hash array instead of unordered_map because we knew that array size can be 256 thats why choose array since it takes negligible time as compared to unordered_map which takes logn time ,agr array size nhi pta hota to unordered_map use kerte
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
@@ -57,7 +58,7 @@ public:
         int l =0,r=0,maxLen = 0;
         int len = 0;
         while(r < s.size()){
-            if(hash[s[r]] != -1){
+            if(hash[s[r]] != -1){// this (hash[s[r]] automatically turns char in ascii value and use it as index
                 if(hash[s[r]] >= l){
                      l = hash[s[r]]+1;
                 }
