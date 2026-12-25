@@ -44,6 +44,7 @@
 | [0733-flood-fill](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0875-koko-eating-bananas](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0875-koko-eating-bananas) |
+| [0904-fruit-into-baskets](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -66,6 +67,7 @@
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0904-fruit-into-baskets) |
 | [2965-find-missing-and-repeated-values](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
 |  |
@@ -253,6 +255,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Simulation
