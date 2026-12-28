@@ -200,6 +200,7 @@
 | [0070-climbing-stairs](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0509-fibonacci-number) |
@@ -250,6 +251,7 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0509-fibonacci-number) |
@@ -387,6 +389,7 @@
 | [0078-subsets](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/nandani-bytecode/Leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search Tree
